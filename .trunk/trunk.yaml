@@ -21,20 +21,20 @@ lint:
     - pinact
     - osv-scanner
   enabled:
-    - oxlint@1.93.0
-    - grype@0.121.3
-    - shellcheck@0.11.0
-    - shfmt@3.14.1
+    - oxlint@1.96.0
+    - grype@0.122.1
+    - shellcheck@0.12.0
+    - shfmt@3.15.0
     - trunk-toolbox@0.7.0
     - oxipng@10.2.1
     - actionlint@1.7.12
-    - checkov@3.4.4
-    - eslint@10.14.0
+    - checkov@3.4.14
+    - eslint@10.16.0
     - git-diff-check
-    - markdownlint@0.50.0
-    - prettier@3.10.0
+    - markdownlint@0.50.1
+    - prettier@3.10.2
     - taplo@0.10.0
-    - trufflehog@3.99.8
+    - trufflehog@3.100.1
     - yamllint@1.38.0
   ignore:
     - linters:
@@ -59,4 +59,4 @@ actions:
     - pnpm-install
 tools:
   enabled:
-    - oxfmt@0.78.0
+    - oxfmt@0.81.0
