@@ -7,7 +7,7 @@ disable_tools = ["aube", "bun", "npm", "yarn"]
 
 [tools]
 pnpm = { version = "12.11.2" }
-node = { version = "26.10.0" }
+node = { version = "24.22.1" }
 rust = { version = "1.99.0" }
 
 [tasks]
