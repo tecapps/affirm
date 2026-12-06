@@ -29,7 +29,6 @@
   "placement": {
     "mode": "smart",
   },
-  "preview_urls": true,
   "send_metrics": true,
   "upload_source_maps": true,
   "version_metadata": {
