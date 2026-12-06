@@ -23,5 +23,3 @@ openssl rand -base64 32 | pnpm exec wrangler secret put NUXT_SESSION_PASSWORD -c
 Done for staging: in `wrangler.staging.jsonc` replace the TODO with `"secrets": { "required": ["NUXT_SESSION_PASSWORD"] }`.
 
 The same will be necessary for production AFTER first deploy. I'll update this document when we do a prod deploy to test with.
-
-[]
