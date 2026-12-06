@@ -283,4 +283,4 @@ bare `domain.tld`.
 
 ## Everything Else
 
-If you have further questions, just contact Dave. I'm more than happy to help.
+If you have further questions, just contact syn. I'm more than happy to help.
