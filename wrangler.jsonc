@@ -39,7 +39,7 @@
     },
   ],
   "secrets": {
-    "required": ["NUXT_SESSION_PASSWORD"],
+    "required": ["NUXT_APP_SECRET", "NUXT_SESSION_PASSWORD"],
   },
   "send_metrics": true,
   "upload_source_maps": true,
