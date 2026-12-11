@@ -1,0 +1,16 @@
+{
+  "welcome": "¡Bienvenido!",
+  "message": "Este tutorial llega a ti gracias a {name}",
+  "home": "Inicio",
+  "about": "Acerca de",
+  "aboutTitle": "Sobre nosotros",
+  "aboutDescription": "Esta es la página de información de nuestra aplicación.",
+  "buttonPressed": "Has pulsado el botón {count} vez | Has pulsado el botón {count} veces",
+  "currentDate": "Fecha actual: {date}",
+  "deadline": "Fecha límite: {dateTime}",
+  "unitsPrice": "{units} unidades cuestan {price}",
+  "meta": {
+    "title": "Bienvenido a nuestro sitio",
+    "description": "Este es el mejor sitio jamás creado para tutoriales."
+  }
+}

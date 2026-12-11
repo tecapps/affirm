@@ -22,5 +22,6 @@ const { loggedIn } = useUserSession();
         <NuxtLink to="/login" class="link link-hover" active-class="menu-active">Login</NuxtLink>
       </li>
     </ul>
+    <LanguageSwitcher />
   </nav>
 </template>
