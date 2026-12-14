@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Affirm",
+    "description": "Affirm",
+    "pages": {
+      "about": {
+        "title": "Acerca de Affirm",
+        "description": "Una aplicación moderna desarrollada con Nuxt 4, desplegada en Cloudflare Workers y diseñada con Tailwind CSS v4, DaisyUI v5 y la paleta de colores Catppuccin Mocha."
+      },
+      "list": {
+        "title": "Lugares",
+        "description": "Explora la lista de lugares asociados con Affirm."
+      },
+      "login": {
+        "title": "Iniciar sesión — Affirm",
+        "description": "Accede a tu cuenta de Affirm para gestionar tu configuración y preferencias."
+      },
+      "logout": {
+        "title": "Cerrar sesión — Affirm",
+        "description": "Cierra sesión en tu cuenta de Affirm de forma segura."
+      },
+      "register": {
+        "title": "Registrarse — Affirm",
+        "description": "Crea una nueva cuenta de Affirm para acceder a todas sus funcionalidades."
+      }
+    }
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "list": "Lista",
+    "login": "Iniciar sesión",
+    "logout": "Cerrar sesión",
+    "register": "Registrarse",
+    "languageSelector": "Seleccionar idioma",
+    "menuOpen": "Abrir menú de navegación",
+    "menuClose": "Cerrar menú de navegación"
+  },
+  "footer": {
+    "languageLabel": "Idioma"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "seo": {
+    "title": "Affirm",
+    "description": "Affirm",
+    "pages": {
+      "about": {
+        "title": "关于 Affirm",
+        "description": "这是一个部署在 Cloudflare Workers 上的现代化 Nuxt 4 应用程序，采用了 Tailwind CSS v4、DaisyUI v5 以及 Catppuccin Mocha 配色方案。"
+      },
+      "list": {
+        "title": "地点",
+        "description": "浏览与 Affirm 相关的地点列表。"
+      },
+      "login": {
+        "title": "登录 — Affirm",
+        "description": "登录您的 Affirm 账户，以管理您的设置和偏好。"
+      },
+      "logout": {
+        "title": "退出 — Affirm",
+        "description": "安全退出您的 Affirm 账户。"
+      },
+      "register": {
+        "title": "注册 — Affirm",
+        "description": "创建新的 Affirm 账户，以使用各项功能。"
+      }
+    }
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "list": "列表",
+    "login": "登录",
+    "logout": "退出",
+    "register": "注册",
+    "languageSelector": "选择语言",
+    "menuOpen": "打开导航菜单",
+    "menuClose": "关闭导航菜单"
+  },
+  "footer": {
+    "languageLabel": "语言"
+  }
+}
