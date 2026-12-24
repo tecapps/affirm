@@ -4,17 +4,17 @@
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/icon": "^2.6.5",
     "@nuxt/image": "^2.2.1",
-    "@nuxt/scripts": "^1.3.15",
+    "@nuxt/scripts": "^1.4.1",
     "@tailwindcss/vite": "^4.3.5",
     "@unhead/vue": "^3.5.5",
     "daisyui": "^5.8.3",
     "drizzle-orm": "^0.45.4",
     "eslint": "^10.17.0",
     "nuxt": "^4.7.1",
-    "nuxt-auth-utils": "0.6.4",
+    "nuxt-auth-utils": "0.6.5",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.47",
-    "vue-router": "^5.7.1",
+    "vue-router": "^5.7.2",
     "zxcvbn-ts": "^2.4.0"
   },
   "devDependencies": {
@@ -33,8 +33,8 @@
     "rimraf": "^6.1.5",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1",
-    "wrangler": "^4.173.1"
+    "vue-tsc": "^3.4.3",
+    "wrangler": "^4.175.0"
   },
   "devEngines": {
     "runtime": {
