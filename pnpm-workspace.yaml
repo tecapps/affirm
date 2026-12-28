@@ -8,3 +8,5 @@ childConcurrency: 16
 permissions:
   "@unhead/vue":
     skills: true
+  vue-router:
+    skills: true
