@@ -10,3 +10,5 @@ permissions:
     skills: true
   vue-router:
     skills: true
+overrides:
+  typescript: ^6.0.3
