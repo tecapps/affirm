@@ -44,10 +44,10 @@ lint:
         - worker-configuration.d.ts
 actions:
   definitions:
-    - id: pnpm-install
-      display_name: Install dependencies with pnpm
-      description: Run pnpm install to ensure dependencies are up to date
-      run: pnpm install
+    - id: pnpm-format
+      display_name: Run full pnpm formatting pipeline
+      description: Run pnpm format to ensure code is formatted before commit
+      run: pnpm run format
       triggers:
         - git_hooks:
             - pre-commit
@@ -55,8 +55,8 @@ actions:
     - trunk-announce
     - trunk-check-pre-push
     - trunk-fmt-pre-commit
+    - pnpm-format
     - trunk-upgrade-available
-    - pnpm-install
 tools:
   enabled:
     - oxfmt@0.81.0
