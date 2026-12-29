@@ -1,0 +1,46 @@
+{
+  "seo": {
+    "title": "Affirm",
+    "description": "Affirm",
+    "pages": {
+      "home": {
+        "title": "Home",
+        "description": "Welcome to Affirm"
+      },
+      "about": {
+        "title": "About Affirm",
+        "description": "A modern Nuxt 4 application deployed to Cloudflare Workers, styled with Tailwind CSS v4, DaisyUI v5, and the Catppuccin Mocha colour palette."
+      },
+      "list": {
+        "title": "Places",
+        "description": "Explore the list of places associated with Affirm."
+      },
+      "login": {
+        "title": "Login — Affirm",
+        "description": "Access your Affirm account to manage your settings and preferences."
+      },
+      "logout": {
+        "title": "Logout — Affirm",
+        "description": "Log out of your Affirm account securely."
+      },
+      "register": {
+        "title": "Register — Affirm",
+        "description": "Create a new Affirm account to access all features."
+      }
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "list": "List",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "languageSelector": "Select language",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu"
+  },
+  "footer": {
+    "languageLabel": "Language"
+  }
+}

@@ -28,3 +28,7 @@ updates:
       all-dependencies:
         patterns:
           - "*"
+    ignore:
+      - dependency-name: typescript
+        versions:
+          - ">=7.0.0"

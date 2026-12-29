@@ -33,7 +33,29 @@ export default defineNuxtConfig({
     },
     plugins: [tailwindcss()],
   },
-  modules: ["@nuxt/eslint", "@nuxt/fonts", "@nuxt/icon", "@nuxt/image", "@nuxt/scripts", "nuxt-auth-utils"],
+  modules: [
+    "nuxt-auth-utils",
+    "@nuxt/eslint",
+    "@nuxt/fonts",
+    "@nuxt/icon",
+    "@nuxt/image",
+    "@nuxtjs/i18n",
+    "@nuxt/scripts",
+  ],
+  runtimeConfig: {
+    hash: {
+      // OWASP's N=2^14, r=8, p=5 tier: equal strength to N=2^17 but only 16 MiB, which fits the
+      // 128 MB Worker memory limit. Costs ~80 ms CPU per hash, measured in workerd.
+      scrypt: {
+        cost: 2 ** 14,
+        blockSize: 8,
+        parallelization: 5,
+        keyLength: 64,
+        saltSize: 16,
+        maxMemory: 32 * 1024 * 1024,
+      },
+    },
+  },
   $env: {
     production: {
       nitro: {
@@ -66,6 +88,37 @@ export default defineNuxtConfig({
           },
         },
       },
+    },
+  },
+  i18n: {
+    defaultLocale: "en",
+    strategy: "prefix_except_default",
+    langDir: "locales",
+    locales: [
+      {
+        code: "en",
+        language: "en-US",
+        name: "English",
+        file: "en.json",
+      },
+      {
+        code: "es",
+        language: "es-ES",
+        name: "Español",
+        file: "es.json",
+      },
+      {
+        code: "zh",
+        language: "zh-CN",
+        name: "中文",
+        file: "zh.json",
+      },
+    ],
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: "i18n_redirected",
+      redirectOn: "root",
+      fallbackLocale: "en",
     },
   },
 });

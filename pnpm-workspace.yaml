@@ -5,3 +5,10 @@ allowBuilds:
 minimumReleaseAge: 10080 # minutes; 1 week
 autoInstallPeers: true
 childConcurrency: 16
+permissions:
+  "@unhead/vue":
+    skills: true
+  vue-router:
+    skills: true
+overrides:
+  typescript: ^6.0.3
