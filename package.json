@@ -16,7 +16,7 @@
     "nuxt-auth-utils": "0.6.5",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.6",
+    "vue-router": "^5.7.7",
     "zxcvbn-ts": "^2.4.0"
   },
   "devDependencies": {
@@ -33,7 +33,7 @@
     "npm-run-all2": "^9.1.0",
     "prettier": "^3.10.3",
     "rimraf": "^6.1.6",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2",
     "vue-tsc": "^3.4.4",
     "wrangler": "^4.177.0"
